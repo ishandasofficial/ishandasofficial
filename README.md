@@ -1,21 +1,28 @@
-# 💫 About Me:
-I'm actively looking to collaborate with other developers for Open Source, Commercial or Personal Projects.<br>Feel free to reach out to me at official.ishandas18@gmail.com
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=ishandasofficial&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=ishandasofficial&mode=dark&v=2026-11-11" width="100%" alt="Ishan Das's code pet" />
+</picture>
 
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_ishannn18_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ishandasofficial) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:official.ishandas18@gmail.com) 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=ishandasofficial&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=ishandasofficial&mode=dark&v=2026-11-11" width="100%" alt="About Ishan Das: Pursuing BTech(CSE) in AI" />
+</picture>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ishandasofficial&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=ishandasofficial&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ishandasofficial&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<a href="https://github.com/ishandasofficial/FreeCodeCamp-Python-Projects"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=ishandasofficial&i=0&r=FreeCodeCamp-Python-Projects&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=ishandasofficial&i=0&r=FreeCodeCamp-Python-Projects&mode=dark&v=2026-11-11" width="49%" alt="FreeCodeCamp-Python-Projects: This repository contains all those projects of Python which I have made while learning from FreeCodeCamp.org" /></picture></a> <a href="https://github.com/ishandasofficial/ishandasofficial"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=ishandasofficial&i=1&r=ishandasofficial&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=ishandasofficial&i=1&r=ishandasofficial&mode=dark&v=2026-11-11" width="49%" alt="ishandasofficial: GitHub Profile Enhancement Code." /></picture></a>
+<a href="https://github.com/ishandasofficial/C-and-Cpp-Codes"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=ishandasofficial&i=2&r=C-and-Cpp-Codes&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=ishandasofficial&i=2&r=C-and-Cpp-Codes&mode=dark&v=2026-11-11" width="49%" alt="C-and-Cpp-Codes: My C/C++ coding practice and learning journey." /></picture></a> <a href="https://github.com/ishandasofficial/RailNexus"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=ishandasofficial&i=3&r=RailNexus&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=ishandasofficial&i=3&r=RailNexus&mode=dark&v=2026-11-11" width="49%" alt="RailNexus: Unified Document Intelligence &amp; Smart Induction System for Metro Networks" /></picture></a>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ishandasofficial&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=ishandasofficial&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=ishandasofficial&mode=dark&v=2026-11-11" width="100%" alt="Languages: JavaScript, CSS, HTML, Python, C" />
+</picture>
 
----
-[![](https://komarev.com/ghpvc/?username=ishandasofficial&icon=0&color=0)](https://visitcount.itsvg.in)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=ishandasofficial&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=ishandasofficial&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<a href="https://github.com/ishandasofficial">GitHub</a>
+
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
