@@ -1,6 +1,3 @@
-Here is your updated README with your YouTube channel link added to both the top header and the footer:
-
-```html
 <div align="center">
 
 <table width="100%">
@@ -151,5 +148,3 @@ Here is your updated README with your YouTube channel link added to both the top
 </td>
 </tr>
 </table>
-
-```
